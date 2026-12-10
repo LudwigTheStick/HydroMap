@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Hidro žemėlapis</string>
+    <string name="login_hint">Lietuvos upių ir ežerų vandens lygis realiu laiku</string>
+    <string name="mode_login">Prisijungti</string>
+    <string name="mode_register">Nauja paskyra</string>
+    <string name="email">El. paštas</string>
+    <string name="password">Slaptažodis</string>
+    <string name="password_repeat">Pakartokite slaptažodį</string>
+    <string name="login">Prisijungti</string>
+    <string name="register">Sukurti paskyrą</string>
+    <string name="forgot_password">Pamiršote slaptažodį?</string>
+    <string name="reset_sent">Slaptažodžio atkūrimo laiškas išsiųstas: %1$s</string>
+    <string name="logout">Atsijungti</string>
+    <string name="err_email">Įveskite teisingą el. paštą</string>
+    <string name="err_password">Bent 6 simboliai</string>
+    <string name="err_password_match">Slaptažodžiai nesutampa</string>
+    <string name="err_auth">Nepavyko prisijungti</string>
+    <string name="firebase_missing">Firebase nesukonfigūruotas paketui lt.mipt.hydromap: užregistruokite jį Firebase, įdėkite google-services.json į app/ ir perbuildinkite (žr. README).</string>
+    <string name="search">Stotis arba upė</string>
+    <string name="water_body">Upė / ežeras</string>
+    <string name="all_water_bodies">Visos upės ir ežerai</string>
+    <string name="water_body_item">%1$s (%2$d)</string>
+    <string name="retry">Bandyti dar</string>
+    <string name="loading">Įkeliamos stotys…</string>
+    <plurals name="stations_shown">
+        <item quantity="one">%d stotis</item>
+        <item quantity="few">%d stotys</item>
+        <item quantity="many">%d stoties</item>
+        <item quantity="other">%d stočių</item>
+    </plurals>
+    <string name="err_load">Nepavyko įkelti: %1$s</string>
+    <string name="err_detail">Nepavyko įkelti matavimų: %1$s</string>
+    <string name="water_body_label">Vandens telkinys: %1$s</string>
+    <string name="water_level">Vandens lygis</string>
+    <string name="change_24h">Pokytis per 24 h</string>
+    <string name="water_temp">Vandens temp.</string>
+    <string name="chart_title">Vandens lygis per paskutines 24 h</string>
+    <string name="cm">%1$s cm</string>
+    <string name="celsius">%1$s °C</string>
+    <string name="change_fmt">%1$s %2$s cm</string>
+    <string name="updated_fmt">Išmatuota %1$s UTC</string>
+</resources>

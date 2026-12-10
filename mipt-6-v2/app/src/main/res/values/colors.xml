@@ -1,0 +1,7 @@
+<resources>
+    <color name="teal">#FF00838F</color>
+    <color name="teal_dark">#FF005662</color>
+    <color name="rising">#FFD84315</color>
+    <color name="falling">#FF1565C0</color>
+    <color name="steady">#FF616161</color>
+</resources>

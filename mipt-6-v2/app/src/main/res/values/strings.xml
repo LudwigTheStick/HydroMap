@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Hydro Map</string>
+    <string name="login_hint">Live water levels of Lithuanian rivers and lakes</string>
+    <string name="mode_login">Sign in</string>
+    <string name="mode_register">New account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="password_repeat">Repeat password</string>
+    <string name="login">Sign in</string>
+    <string name="register">Create account</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_sent">Password reset email sent to %1$s</string>
+    <string name="logout">Sign out</string>
+    <string name="err_email">Enter a valid email</string>
+    <string name="err_password">At least 6 characters</string>
+    <string name="err_password_match">Passwords do not match</string>
+    <string name="err_auth">Authentication failed</string>
+    <string name="firebase_missing">Firebase is not configured for lt.mipt.hydromap: register this package in Firebase, put its google-services.json in app/ and rebuild (see README).</string>
+    <string name="search">Station or river</string>
+    <string name="water_body">River / lake</string>
+    <string name="all_water_bodies">All rivers and lakes</string>
+    <string name="water_body_item">%1$s (%2$d)</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading stations…</string>
+    <plurals name="stations_shown">
+        <item quantity="one">%d station</item>
+        <item quantity="other">%d stations</item>
+    </plurals>
+    <string name="err_load">Failed to load: %1$s</string>
+    <string name="err_detail">Failed to load measurements: %1$s</string>
+    <string name="water_body_label">Water body: %1$s</string>
+    <string name="water_level">Water level</string>
+    <string name="change_24h">24 h change</string>
+    <string name="water_temp">Water temp.</string>
+    <string name="chart_title">Water level, last 24 h</string>
+    <string name="cm">%1$s cm</string>
+    <string name="celsius">%1$s °C</string>
+    <string name="change_fmt">%1$s %2$s cm</string>
+    <string name="updated_fmt">Measured %1$s UTC</string>
+</resources>

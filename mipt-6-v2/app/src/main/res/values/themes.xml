@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.HydroMap" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorPrimaryDark">@color/teal_dark</item>
+        <item name="colorSecondary">@color/teal</item>
+    </style>
+</resources>
